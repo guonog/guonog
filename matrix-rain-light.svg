@@ -183,10 +183,6 @@
     <text x="104" y="218" font-size="13" fill="#57606A" xml:space="preserve">// mobile-first · API-driven · cloud-ready</text>
   </g>
 
-  <g class="fade" style="animation-delay:.95s">
-    <text x="104" y="250" font-size="13" xml:space="preserve"><tspan fill="#1A7F37">~/dev $ </tspan><tspan fill="#24292F">git push origin main</tspan><tspan class="cursor" fill="#0969DA">▌</tspan></text>
-  </g>
-
   <g class="fade" style="animation-delay:.78s">
     <text x="104" y="218" font-size="13" fill="#57606A" xml:space="preserve">// mobile-first · API-driven · cloud-ready</text>
   </g>
