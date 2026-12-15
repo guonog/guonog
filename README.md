@@ -1,4 +1,8 @@
-<h1 align="center">Olá 👋, eu sou o Gustavo Nogueira</h1>
+<!-- <h1 align="center">Olá 👋, eu sou o Gustavo Nogueira</h1> -->
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/guonog/guonog/main/matrix-rain.svg" width="100%" alt="Gustavo Nogueira — Desenvolvedor Mobile e Full Stack" />
+</p>
 
 <p align="center">
   <b>Desenvolvedor Mobile e Full Stack</b>
