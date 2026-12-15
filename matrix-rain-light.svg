@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="900" height="320" viewBox="0 0 900 320"
+     font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
+     role="img" aria-label="Gustavo Nogueira — Desenvolvedor Mobile e Full Stack">
+
+  <title>Gustavo Nogueira — Desenvolvedor Mobile e Full Stack</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EEF2F6"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969DA"/>
+      <stop offset="50%" stop-color="#8250DF"/>
+      <stop offset="100%" stop-color="#1A7F37"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D0D7DE"/>
+      <stop offset="60%" stop-color="#0969DA" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#D0D7DE"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0969DA" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="soft" x="-30%" y="-60%" width="160%" height="220%">
+      <feDropShadow dx="0" dy="1" stdDeviation="4" flood-color="#0969DA" flood-opacity=".18"/>
+    </filter>
+
+    <clipPath id="typeClip">
+      <rect class="type" x="104" y="136" width="0" height="28"/>
+    </clipPath>
+
+    <clipPath id="cardClip">
+      <rect x="80" y="45" width="740" height="230" rx="14"/>
+    </clipPath>
+
+    <g id="c1" fill="#0969DA">
+      <text x="0" y="0" font-size="14" letter-spacing="1">
+        <tspan x="0" dy="0">{</tspan>
+        <tspan x="0" dy="20">}</tspan>
+        <tspan x="0" dy="20">=&gt;</tspan>
+        <tspan x="0" dy="20">(</tspan>
+        <tspan x="0" dy="20">;</tspan>
+        <tspan x="0" dy="20">/&gt;</tspan>
+        <tspan x="0" dy="20">[</tspan>
+        <tspan x="0" dy="20">]</tspan>
+        <tspan x="0" dy="20">|</tspan>
+        <tspan x="0" dy="20">0</tspan>
+        <tspan x="0" dy="20">1</tspan>
+        <tspan x="0" dy="20">#</tspan>
+        <tspan x="0" dy="20">$</tspan>
+        <tspan x="0" dy="20">!</tspan>
+        <tspan x="0" dy="20">?</tspan>
+        <tspan x="0" dy="20">:</tspan>
+      </text>
+    </g>
+
+    <g id="c2" fill="#1A7F37">
+      <text x="0" y="0" font-size="14" letter-spacing="1">
+        <tspan x="0" dy="0">n</tspan>
+        <tspan x="0" dy="20">o</tspan>
+        <tspan x="0" dy="20">d</tspan>
+        <tspan x="0" dy="20">e</tspan>
+        <tspan x="0" dy="20">=&gt;</tspan>
+        <tspan x="0" dy="20">a</tspan>
+        <tspan x="0" dy="20">p</tspan>
+        <tspan x="0" dy="20">i</tspan>
+        <tspan x="0" dy="20">(</tspan>
+        <tspan x="0" dy="20">)</tspan>
+        <tspan x="0" dy="20">0</tspan>
+        <tspan x="0" dy="20">1</tspan>
+        <tspan x="0" dy="20">;</tspan>
+        <tspan x="0" dy="20">=</tspan>
+        <tspan x="0" dy="20">+</tspan>
+        <tspan x="0" dy="20">*</tspan>
+      </text>
+    </g>
+
+    <g id="c3" fill="#8250DF">
+      <text x="0" y="0" font-size="14" letter-spacing="1">
+        <tspan x="0" dy="0">c</tspan>
+        <tspan x="0" dy="20">o</tspan>
+        <tspan x="0" dy="20">n</tspan>
+        <tspan x="0" dy="20">s</tspan>
+        <tspan x="0" dy="20">t</tspan>
+        <tspan x="0" dy="20">&lt;</tspan>
+        <tspan x="0" dy="20">&gt;</tspan>
+        <tspan x="0" dy="20">/</tspan>
+        <tspan x="0" dy="20">.</tspan>
+        <tspan x="0" dy="20">:</tspan>
+        <tspan x="0" dy="20">~</tspan>
+        <tspan x="0" dy="20">@</tspan>
+        <tspan x="0" dy="20">%</tspan>
+        <tspan x="0" dy="20">^</tspan>
+        <tspan x="0" dy="20">&amp;</tspan>
+        <tspan x="0" dy="20">_</tspan>
+      </text>
+    </g>
+  </defs>
+
+  <style>
+    .rain { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
+    @keyframes fall {
+      from { transform: translateY(-360px); }
+      to   { transform: translateY(340px); }
+    }
+    .type { animation: type 2.2s steps(32, end) 1.1s forwards; }
+    @keyframes type { to { width: 292px; } }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+    .scan { animation: scan 5.5s ease-in-out infinite; }
+    @keyframes scan {
+      0%   { transform: translateY(0);     opacity: 0; }
+      25%  { opacity: .5; }
+      75%  { opacity: .5; }
+      100% { transform: translateY(228px); opacity: 0; }
+    }
+    .fade { animation: fade 1s ease-out both; }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(7px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+  </style>
+
+  <rect width="900" height="320" fill="url(#bg)"/>
+
+  <g opacity="0.22">
+    <g transform="translate(10,0)"><g class="rain" style="animation-duration:12s;animation-delay:-2s" opacity=".45"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(56,0)"><g class="rain" style="animation-duration:9s;animation-delay:-7s" opacity=".7"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(102,0)"><g class="rain" style="animation-duration:14s;animation-delay:-11s" opacity=".35"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(148,0)"><g class="rain" style="animation-duration:10s;animation-delay:-4s" opacity=".55"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(194,0)"><g class="rain" style="animation-duration:16s;animation-delay:-9s" opacity=".3"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(240,0)"><g class="rain" style="animation-duration:11s;animation-delay:-1s" opacity=".6"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(286,0)"><g class="rain" style="animation-duration:13s;animation-delay:-6s" opacity=".4"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(332,0)"><g class="rain" style="animation-duration:8.5s;animation-delay:-3s" opacity=".65"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(378,0)"><g class="rain" style="animation-duration:15s;animation-delay:-12s" opacity=".35"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(424,0)"><g class="rain" style="animation-duration:10.5s;animation-delay:-5s" opacity=".5"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(470,0)"><g class="rain" style="animation-duration:12.5s;animation-delay:-8s" opacity=".45"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(516,0)"><g class="rain" style="animation-duration:9.5s;animation-delay:-2.5s" opacity=".6"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(562,0)"><g class="rain" style="animation-duration:14.5s;animation-delay:-10s" opacity=".32"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(608,0)"><g class="rain" style="animation-duration:11.5s;animation-delay:-4.5s" opacity=".55"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(654,0)"><g class="rain" style="animation-duration:15.5s;animation-delay:-13s" opacity=".3"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(700,0)"><g class="rain" style="animation-duration:10s;animation-delay:-6.5s" opacity=".6"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(746,0)"><g class="rain" style="animation-duration:13.5s;animation-delay:-1.5s" opacity=".4"><use xlink:href="#c2"/></g></g>
+    <g transform="translate(792,0)"><g class="rain" style="animation-duration:9s;animation-delay:-8.5s" opacity=".55"><use xlink:href="#c3"/></g></g>
+    <g transform="translate(838,0)"><g class="rain" style="animation-duration:16s;animation-delay:-11.5s" opacity=".3"><use xlink:href="#c1"/></g></g>
+    <g transform="translate(884,0)"><g class="rain" style="animation-duration:12s;animation-delay:-3.5s" opacity=".5"><use xlink:href="#c2"/></g></g>
+  </g>
+
+  <rect x="80" y="45" width="740" height="230" rx="14"
+        fill="#FFFFFF" fill-opacity="0.94" stroke="url(#cardStroke)" stroke-width="1.2"/>
+
+  <g class="pulse">
+    <circle cx="104" cy="70" r="5" fill="#FF5F56"/>
+    <circle cx="122" cy="70" r="5" fill="#FFBD2E"/>
+    <circle cx="140" cy="70" r="5" fill="#27C93F"/>
+  </g>
+
+  <line x1="80" y1="86" x2="820" y2="86" stroke="#D8DEE4" stroke-width="1"/>
+
+  <g class="fade" style="animation-delay:.15s">
+    <text x="104" y="126" font-size="36" font-weight="700" fill="url(#nameGrad)" filter="url(#soft)">Gustavo Nogueira</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.35s">
+    <text x="104" y="156" font-size="15" fill="#0969DA" clip-path="url(#typeClip)" xml:space="preserve">Desenvolvedor Mobile &amp; Full Stack</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.6s">
+    <text x="104" y="192" font-size="14" xml:space="preserve">
+      <tspan fill="#CF222E">const</tspan>
+      <tspan fill="#1F2328"> stack = [</tspan>
+      <tspan fill="#0A3069">"React Native"</tspan>
+      <tspan fill="#1F2328">, </tspan>
+      <tspan fill="#0A3069">"Node.js"</tspan>
+      <tspan fill="#1F2328">, </tspan>
+      <tspan fill="#0A3069">"TypeScript"</tspan>
+      <tspan fill="#1F2328">, </tspan>
+      <tspan fill="#0A3069">"Azure"</tspan>
+      <tspan fill="#1F2328">];</tspan>
+    </text>
+  </g>
+
+  <g class="fade" style="animation-delay:.78s">
+    <text x="104" y="218" font-size="13" fill="#57606A" xml:space="preserve">// mobile-first · API-driven · cloud-ready</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.95s">
+    <text x="104" y="250" font-size="13" xml:space="preserve">
+      <tspan fill="#1A7F37">~/dev $ </tspan>
+      <tspan fill="#24292F">git push origin main</tspan>
+    </text>
+    <rect class="cursor" x="332" y="239" width="8" height="14" fill="#0969DA"/>
+  </g>
+
+  <g clip-path="url(#cardClip)">
+    <rect class="scan" x="80" y="46" width="740" height="2" fill="url(#scanGrad)"/>
+  </g>
+</svg>
