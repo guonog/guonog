@@ -1,7 +1,11 @@
 <!-- <h1 align="center">Olá 👋, eu sou o Gustavo Nogueira</h1> -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/guonog/guonog/main/matrix-rain.svg" width="100%" alt="Gustavo Nogueira — Desenvolvedor Mobile e Full Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guonog/guonog/main/matrix-rain-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/guonog/guonog/main/matrix-rain-light.svg">
+    <img src="https://raw.githubusercontent.com/guonog/guonog/main/matrix-rain-light.svg" width="100%" alt="Gustavo Nogueira — Desenvolvedor Mobile e Full Stack">
+  </picture>
 </p>
 
 <p align="center">
