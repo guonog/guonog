@@ -176,20 +176,17 @@
   </g>
 
   <g class="fade" style="animation-delay:.6s">
-    <text x="104" y="192" font-size="14" xml:space="preserve">
-      <tspan fill="#FF7B72">const</tspan>
-      <tspan fill="#E6EDF3"> stack = [</tspan>
-      <tspan fill="#A5D6FF">"React Native"</tspan>
-      <tspan fill="#E6EDF3">, </tspan>
-      <tspan fill="#A5D6FF">"Node.js"</tspan>
-      <tspan fill="#E6EDF3">, </tspan>
-      <tspan fill="#A5D6FF">"TypeScript"</tspan>
-      <tspan fill="#E6EDF3">, </tspan>
-      <tspan fill="#A5D6FF">"Azure"</tspan>
-      <tspan fill="#E6EDF3">];</tspan>
-    </text>
+    <text x="104" y="192" font-size="14" xml:space="preserve"><tspan fill="#FF7B72">const</tspan><tspan fill="#E6EDF3"> stack = [</tspan><tspan fill="#A5D6FF">"React Native"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#A5D6FF">"Node.js"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#A5D6FF">"TypeScript"</tspan><tspan fill="#E6EDF3">, </tspan><tspan fill="#A5D6FF">"Azure"</tspan><tspan fill="#E6EDF3">];</tspan></text>
   </g>
 
+  <g class="fade" style="animation-delay:.78s">
+    <text x="104" y="218" font-size="13" fill="#6E7681" xml:space="preserve">// mobile-first · API-driven · cloud-ready</text>
+  </g>
+
+  <g class="fade" style="animation-delay:.95s">
+    <text x="104" y="250" font-size="13" xml:space="preserve"><tspan fill="#3FB950">~/dev $ </tspan><tspan fill="#C9D1D9">git push origin main</tspan><tspan class="cursor" fill="#79C0FF">▌</tspan></text>
+  </g>
+  
   <g class="fade" style="animation-delay:.78s">
     <text x="104" y="218" font-size="13" fill="#6E7681" xml:space="preserve">// mobile-first · API-driven · cloud-ready</text>
   </g>
